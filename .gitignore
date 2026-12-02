@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+# reports contain personal details of real people
+report*.md
+report*.json
+rishta_check_report*.md
